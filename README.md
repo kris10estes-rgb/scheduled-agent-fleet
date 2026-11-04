@@ -2,7 +2,7 @@
 
 Scheduled AI agents read the tools, apply priority logic, and draft leadership-ready status before anyone logs on. This repo is the standard they run on, the priority logic as code, and the eval harness proving two rules hold on every run: every claim cites a source, and nothing sends without a human.
 
-Built by Kristen Estes, a Director of Content Operations with 20 years in creative and content ops and a PMP, as a public proof-of-work for senior AI Product and AI Operations roles. [LinkedIn](https://www.linkedin.com/in/kris10estes)
+Built by Kristen Estes, a Director of Content Operations with 20 years in creative and content ops and a PMP, as a working example of how I build AI operations systems. [LinkedIn](https://www.linkedin.com/in/kris10estes)
 
 **For AI enablement teams:** the spec standard is how a team adopts agents safely. Anyone can read an agent's contract, and the two rules are enforced in code instead of left to training.
 
